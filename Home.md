@@ -1,4 +1,4 @@
-# Describes procedure to remote debug istiod pod using an IDE like IntelliJ or GoLand.
+# How to remote debug istiod pod using an IDE like IntelliJ or GoLand.
 
  Istio deploys its control plane as a container/pod on Kubernetes. Debugging in a container environment can be hard, and as developers we often tend to use very tedious methods to debug issues which is time consuming. As an example, imagine that you have a case where the traffic is not managed in the right way in a customer deployment, or you are trying to develop a new feature on Istio and hits an issue due to wrong configuration being pushed to the sidecar.
 
