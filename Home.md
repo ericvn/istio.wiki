@@ -130,9 +130,11 @@
  * Now set a breakpoint in the code from the IDE. The breakpoint would depend on the functionality you are going to test and the code area you want to debug.
 
  * Start the Go Remote Debugger from the IDE as shown in the below diagram. If port forwarding is working correctly, and if the container is built properly with Delve debug configuration, the Debugger will attach to the istiod remote pod.
+
    [[ images/goland-start-debugger.png ]]
    <b>Start the Debugger</b>
 
  * Apply some Istio configuration. For example, you can create any resource from the [`bookinfo application`](/docs/examples/bookinfo/#deploying-the-application). Now you would be able to see the respective breakpoint in the code getting hit, and you can step through the code as needed.
+
    [[ images/goland-breakpoint-hit.png ]]
    <b>Hitting the listener Breakpoint on Configuration</b>
